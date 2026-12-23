@@ -1,0 +1,7 @@
+imageio-ffmpeg==0.8.2
+numpy==2.5.5
+requests==2.34.2
+sherpa-onnx==2.0.4
+tesserocr==2.13.0
+wordfreq==3.1.1
+youtube-transcript-api==1.2.6

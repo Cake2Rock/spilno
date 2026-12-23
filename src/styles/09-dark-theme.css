@@ -1,0 +1,23 @@
+[data-theme="dark"] .badge.green {
+  background: #324631;
+  color: #bbd4a7;
+}
+[data-theme="dark"] .badge.amber {
+  background: #4a3e26;
+  color: #d8bc88;
+}
+[data-theme="dark"] .badge.red,
+[data-theme="dark"] .attendance-table td.absent {
+  background: #4a302c;
+  color: #e0a394;
+}
+[data-theme="dark"] .sidebar nav > button {
+  color: #a6b39f;
+}
+[data-theme="dark"] .sidebar nav > button.active {
+  color: #cae1b3;
+}
+[data-theme="dark"] .sidebar nav > button > b {
+  background: #34452d;
+  color: #c0d6ad;
+}

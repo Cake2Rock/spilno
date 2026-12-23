@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 224" width="360" height="224" fill="none" stroke="#b4cdb5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="m0 4 4-4" opacity=".65" stroke-width=".7"/>
+    </pattern>
+    <pattern id="tiles" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h6M3 1v3" opacity=".42" stroke-width=".7"/>
+    </pattern>
+    <g id="window">
+      <path d="M-6 0H6M-4 2h8v14h-8zM0 2v14M-4 7h8M-6 18H6"/>
+      <path d="M-3 3h2v3h-2zm4 0h2v3H1z" stroke="none" fill="#ebd59a"/>
+    </g>
+    <g id="bay">
+      <use href="#window"/>
+      <use href="#window" y="26"/>
+      <path d="M-4 69V57a4 4 0 0 1 8 0v12M-5 69H5M0 53v16M-4 58h8"/>
+    </g>
+    <g id="wing">
+      <path d="M-12 0 0-16h106L118 0Z" fill="url(#tiles)"/>
+      <path d="M-12 0h130v4H-12zM-10 7h123m-123 0v77m-3 0h123M-10 33h122m-122 23h122m-122 3h122"/>
+      <use href="#bay" y="11"/><use href="#bay" x="21" y="11"/><use href="#bay" x="42" y="11"/><use href="#bay" x="63" y="11"/><use href="#bay" x="84" y="11"/>
+    </g>
+    <g id="column">
+      <path d="M-5 0H5v3H-5zM-4 6h8m-7 0v52h6V6m-4 1v50M-4 59h8m-9 3H5" />
+    </g>
+    <g id="poplar">
+      <path d="M0 0C-10-5-15-22-10-38c-1-13 7-40 10-44 5 7 7 23 8 32 5 17 9 39-8 50Z" fill="#123f36"/>
+      <path d="M0 0c12-17 4-61 0-82 8 22 19 70 0 82Z" fill="url(#hatch)"/>
+      <path d="M0 14v-79m0 57-10-19m10 4 8-17m-8 4-7-13m7-1 4-11M-6-11l-5-12m6-10-4-9" stroke-width=".85"/>
+    </g>
+    <g id="trees">
+      <use href="#poplar" transform="translate(0 0) scale(.71)"/>
+      <use href="#poplar" x="17" y="-4"/>
+      <use href="#poplar" transform="translate(32 2) scale(.84)"/>
+    </g>
+  </defs>
+  <path opacity=".47" d="M23 115h62m-45-4h28c6-13 13-14 22-9 6-21 30-26 39-9 12-4 19-1 24 10h22m-81 6h47m-27 4h36m108-29h99m-93-6h21c7-11 12-13 23-12 8-17 24-14 29-4 13-3 18 3 21 7h5m-47 2h14m-52 19h27M3 186h44m22 8H31"/>
+  <path d="M63 72q7 0 10 6 2-8 11-10m8-10q5-1 8 3 1-5 7-6m-53 4q4-1 7 3 1-5 7-6" stroke-width="1.35"/>
+  <circle cx="282" cy="47" r="17" stroke="#e3cb8c"/>
+  <path d="M282 30a17 17 0 0 1 0 34 14 17 0 0 0 0-34Z" stroke="none" fill="#e3cb8c"/>
+  <g opacity=".83">
+    <use href="#wing" x="82" y="141"/>
+    <use href="#wing" x="247" y="141"/>
+  </g>
+  <g fill="#123f36">
+    <path d="M172 124v-22h10V61h46v41h10v22Z"/>
+    <path d="M178 60h54v4h-54zm3-4h48C229 30 210 40 205 22c-5 18-24 8-24 34Z"/>
+    <path d="M199 34q-10 5-12 22m16-25q-5 9-5 25m9-25q5 9 5 25m-1-22q10 5 12 22m-18-34V6m0 1q8-5 16 0v8q-8-5-16 0"/>
+    <path d="M185 67v31m4-31v31m32-31v31m4-31v31m-46 1h52v4h-52zM175 107h60"/>
+    <circle cx="205" cy="82" r="13"/>
+    <circle cx="205" cy="82" r="10" stroke="#e3cb8c"/>
+    <path stroke="#e3cb8c" d="M205 75v7l6 3"/>
+    <path d="M148 222v-76l57-28 57 28v76z"/>
+    <path d="m143 139 62-29 62 29-2 5-60-28-60 28Z"/>
+    <path d="m160 141 45-21 45 21Z" fill="url(#hatch)"/>
+    <circle cx="205" cy="133" r="6"/>
+    <path d="M145 145h120v5H145Z"/>
+    <path d="M151 152h108v59H151z" fill="url(#hatch)" opacity=".48"/>
+    <path d="M198 211v-31a7 7 0 0 1 14 0v31zM205 181v30m-7-30h14"/>
+    <use href="#column" x="155" y="151"/><use href="#column" x="174" y="151"/>
+    <use href="#column" x="192" y="151"/><use href="#column" x="218" y="151"/>
+    <use href="#column" x="236" y="151"/><use href="#column" x="255" y="151"/>
+    <path d="M145 214h120v4H145zm-4 4h128v4H141zm-4 4h136v5H137z"/>
+  </g>
+  <g>
+    <use href="#trees" transform="translate(46 215) scale(1.35)"/>
+    <use href="#trees" transform="translate(20 223) scale(.58)"/>
+    <use href="#trees" transform="translate(372 212) scale(-1.46 1.46)"/>
+    <use href="#trees" transform="translate(308 221) scale(.74)"/>
+    <path d="M0 224q9-13 22-6 13-19 26-3 16-20 31 0 10-14 26-7 10-13 17-2 19-9 22 18m119 0q5-17 18-11 14-18 31-2 7-7 17 1 19-20 34 1v21H0Z" fill="#123f36"/>
+    <path d="M23 224q3-10 15-10m7 10q6-14 21-12m8 13q9-8 15-7m-2 7q7-9 17-10m8 9q10-14 16-11m144 12q9-11 22-12m6 11q10-10 15-9m19 10q10-17 24-12"/>
+  </g>
+</svg>

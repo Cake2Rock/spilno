@@ -1,0 +1,294 @@
+@media (min-width: 1600px) {
+  .workspace main {
+    padding: 32px 48px 0;
+  }
+  .topbar {
+    padding: 0 48px;
+  }
+}
+@media (max-width: 1250px) {
+  .sidebar {
+    width: 208px;
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+  .workspace {
+    margin-left: 208px;
+  }
+  .topbar {
+    padding: 0 25px;
+  }
+  .workspace main {
+    padding: 24px 25px 0;
+  }
+  .timezone {
+    display: none;
+  }
+}
+@media (max-width: 1000px) {
+  .sidebar {
+    width: 190px;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .workspace {
+    margin-left: 190px;
+  }
+  .brand {
+    font-size: 27px;
+    padding-left: 11px;
+  }
+  .group-switch {
+    padding: 10px 8px;
+    gap: 8px;
+  }
+  .sidebar nav > button {
+    font-size: 14px;
+    padding: 11px;
+    gap: 10px;
+  }
+  .nav-caption {
+    font-size: 12px;
+  }
+  .workspace main {
+    padding: 22px 22px 0;
+  }
+  .topbar {
+    height: 67px;
+    padding: 0 22px;
+  }
+  .top-actions {
+    gap: 12px;
+  }
+  .search-button span {
+    display: none;
+  }
+  .search-button {
+    padding: 8px;
+  }
+  .top-divider {
+    display: none;
+  }
+  .demo-banner {
+    font-size: 12px;
+    align-items: start;
+  }
+  .demo-banner > span {
+    flex-wrap: wrap;
+  }
+  .demo-banner > span {
+    max-width: 210px;
+  }
+  .demo-banner button {
+    font-size: 12px;
+  }
+  .toast {
+    left: calc(50% + 80px);
+  }
+}
+@media (max-width: 760px) {
+  .sidebar {
+    transform: translateX(-100%);
+    transition: transform 0.15s;
+    width: 235px;
+    padding: 25px 17px 0;
+  }
+  .sidebar.open {
+    transform: none;
+  }
+  .mobile-shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #10201666;
+    z-index: 39;
+  }
+  .workspace {
+    margin-left: 0;
+  }
+  .mobile-menu {
+    display: inline-flex;
+  }
+  .topbar {
+    height: 62px;
+    padding: 0 18px;
+  }
+  .breadcrumb {
+    gap: 11px;
+    font-size: 13px;
+  }
+  .crumb-home {
+    font-size: 13px;
+  }
+  .crumb-home svg {
+    display: none;
+  }
+  .crumb-slash {
+    margin: 0 1px;
+  }
+  .top-actions {
+    gap: 6px;
+  }
+  .workspace main {
+    padding: 18px 18px 0;
+  }
+  .demo-banner {
+    margin-bottom: 25px;
+    gap: 10px;
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+  .demo-banner > span {
+    max-width: 155px;
+    line-height: 1.7;
+    display: block;
+  }
+  .demo-banner button {
+    font-size: 12px;
+    white-space: normal;
+    max-width: 125px;
+    text-align: left;
+    line-height: 1.7;
+    gap: 5px;
+  }
+  .demo-banner button > svg {
+    flex-shrink: 0;
+  }
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.1px;
+    margin-bottom: 9px;
+  }
+  .app-footer {
+    font-size: 12px;
+    padding: 22px 0;
+    margin-top: 27px;
+  }
+  .filterbar {
+    gap: 10px;
+    margin-bottom: 17px;
+  }
+  .filterbar select {
+    font-size: 13px;
+    max-width: 100%;
+    min-height: 36px;
+  }
+  .filterbar > .muted {
+    font-size: 13px;
+    margin-left: 0;
+  }
+  .inline-search {
+    min-width: 100%;
+    width: 100%;
+  }
+  .segmented button {
+    font-size: 13px;
+    padding: 6px 9px;
+  }
+  .checkbox-inline {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .locked-panel {
+    padding: 50px 18px;
+  }
+  .locked-panel h2 {
+    font-size: 21px;
+    max-width: 290px;
+  }
+  .locked-panel p {
+    font-size: 14px;
+  }
+  .attendance-panel {
+    --name-width: clamp(100px, 38vw, 210px);
+  }
+  .attendance-table th:nth-child(2),
+  .attendance-table td.sticky-name {
+    padding-inline: 9px;
+  }
+  .attendance-table td.sticky-name {
+    font-size: 13px;
+  }
+  .notice {
+    font-size: 13px;
+    padding: 13px;
+  }
+  .modal-overlay {
+    padding: 15px;
+  }
+  .modal {
+    max-height: 94dvh;
+    border-radius: 8px;
+  }
+  .modal-header {
+    padding: 14px 16px;
+    gap: 12px;
+  }
+  .modal-header h2 {
+    font-size: 20px;
+  }
+  .modal-body {
+    padding: 16px;
+  }
+  .form-grid {
+    gap: 17px 13px;
+  }
+  .form-grid label {
+    font-size: 14px;
+  }
+  .form-grid input,
+  .form-grid select {
+    font-size: 14px;
+    padding: 9px 10px;
+  }
+  .form-grid .span-two {
+    grid-column: span 2;
+  }
+  .form-footer {
+    gap: 8px;
+  }
+  .form-footer .btn {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+  .form-footer .danger {
+    font-size: 13px;
+  }
+  .toast {
+    left: 50%;
+    bottom: 20px;
+    min-width: 270px;
+    font-size: 14px;
+    padding: 15px;
+  }
+  .modal-actions .btn {
+    font-size: 14px;
+  }
+  .detail-badges {
+    gap: 9px;
+  }
+  .detail-badges > span:not(.badge) {
+    font-size: 13px;
+  }
+}
+@media (max-width: 390px) {
+  .attendance-table th:first-child,
+  .attendance-table td:first-child {
+    display: none;
+  }
+  .breadcrumb .crumb-home {
+    display: none;
+  }
+  .breadcrumb .crumb-slash {
+    display: none;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-grid .span-two {
+    grid-column: span 1;
+  }
+  .filterbar .segmented button {
+    font-size: 12px;
+  }
+}

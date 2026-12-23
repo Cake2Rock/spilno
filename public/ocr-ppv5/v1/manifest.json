@@ -1,0 +1,52 @@
+[
+  {
+    "file": "ort.wasm.min.js",
+    "source": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.23.2.tgz",
+    "sha256": "c6bc9f8e1d0ecc3983a57910e6a30b2230a512bcd2e0207cd64306459c3de7b4"
+  },
+  {
+    "file": "ort-wasm-simd-threaded.mjs",
+    "source": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.23.2.tgz",
+    "sha256": "90a557d15c02bac4504d95b67f431d8594635ed2a0a62a7f2cd83d090ff91d3e"
+  },
+  {
+    "file": "ort-wasm-simd-threaded.wasm",
+    "source": "https://registry.npmjs.org/onnxruntime-web/-/onnxruntime-web-1.23.2.tgz",
+    "sha256": "45eaee27761ad883742a8d4b8fce1538d60ce43b51adf1726fafccc59b8c1a15"
+  },
+  {
+    "file": "opencv.js",
+    "source": "https://registry.npmjs.org/@techstark/opencv-js/-/opencv-js-4.11.0-release.1.tgz",
+    "sha256": "5ad229d2666fce6803a3af4a569121bd6da8d09d5c164dbafb0d7f758460c25e"
+  },
+  {
+    "file": "OPENCV-LICENSE.txt",
+    "source": "https://registry.npmjs.org/@techstark/opencv-js/-/opencv-js-4.11.0-release.1.tgz",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "file": "clipper.js",
+    "source": "https://registry.npmjs.org/clipper-lib/-/clipper-lib-6.4.2.tgz",
+    "sha256": "a650c6946682edc1a64016f6553eeb5c32ce45eb7ca0ad5d8221961af011d97c"
+  },
+  {
+    "file": "CLIPPER-README.txt",
+    "source": "https://registry.npmjs.org/clipper-lib/-/clipper-lib-6.4.2.tgz",
+    "sha256": "38ef99d1cdc2f4ca39b455eff3fd87373e129dddbb81c6546981f8657d38ff76"
+  },
+  {
+    "file": "ch_PP-OCRv5_det_mobile.onnx",
+    "source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.9.2/onnx/PP-OCRv5/det/ch_PP-OCRv5_det_mobile.onnx",
+    "sha256": "4d97c44a20d30a81aad087d6a396b08f786c4635742afc391f6621f5c6ae78ae"
+  },
+  {
+    "file": "eslav_PP-OCRv5_rec_mobile.onnx",
+    "source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.9.2/onnx/PP-OCRv5/rec/eslav_PP-OCRv5_rec_mobile.onnx",
+    "sha256": "08705d6721849b1347d26187f15a5e362c431963a2a62bfff4feac578c489aab"
+  },
+  {
+    "file": "en_PP-OCRv5_rec_mobile.onnx",
+    "source": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.9.2/onnx/PP-OCRv5/rec/en_PP-OCRv5_rec_mobile.onnx",
+    "sha256": "c3461add59bb4323ecba96a492ab75e06dda42467c9e3d0c18db5d1d21924be8"
+  }
+]

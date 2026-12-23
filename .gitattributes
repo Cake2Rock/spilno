@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.webm binary
+
+# Byte-exact inputs for public/ocr-ppv5/v1/manifest.json, including JavaScript and licenses.
+/public/ocr-ppv5/v1/** -text !eol linguist-vendored

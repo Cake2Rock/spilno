@@ -1,0 +1,270 @@
+/* The layout selector is shared with both previous versions. */
+.finish-switch {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 10px;
+  cursor: pointer;
+  color: var(--text);
+  border-radius: var(--radius);
+  position: relative;
+}
+.finish-switch select {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  min-height: 0;
+  opacity: 0;
+}
+.finish-switch:focus-within {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+@media (max-width: 660px) {
+  .finish-switch span {
+    display: none;
+  }
+  .topbar .finish-switch {
+    padding: 0 7px;
+  }
+}
+
+:root[data-planner] {
+  --planner-width: min(1230px, 100% - 8vw);
+}
+[data-planner] .workspace {
+  margin: 0;
+}
+[data-planner] .workspace main,
+.planner-bar {
+  width: var(--planner-width);
+  margin-inline: auto;
+  max-width: none;
+}
+[data-planner] .workspace main {
+  padding: 0;
+}
+.planner-header {
+  position: relative;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+.planner-bar,
+.planner-bar nav,
+.planner-tools,
+.planner-login,
+.planner-account button {
+  display: flex;
+  align-items: center;
+}
+.planner-bar {
+  min-height: 68px;
+  gap: clamp(20px, 3.6vw, 58px);
+}
+.planner-bar .brand {
+  padding: 0;
+  font-size: 1.7rem;
+  gap: 7px;
+  color: var(--green);
+}
+.planner-bar .brand-symbol {
+  width: 36px;
+  height: 36px;
+  border-radius: 7px;
+}
+.planner-bar nav {
+  gap: clamp(17px, 2vw, 32px);
+  align-self: stretch;
+}
+.planner-bar nav button {
+  height: 100%;
+  position: relative;
+  white-space: nowrap;
+  font-size: 0.94rem;
+  color: var(--muted);
+  font-weight: 500;
+}
+.planner-bar nav button:hover,
+.planner-bar nav [aria-current] {
+  color: var(--green);
+}
+.planner-bar nav [aria-current] {
+  font-weight: 620;
+}
+.planner-bar nav [aria-current]::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--green);
+}
+.nav-register,
+.nav-register-icon {
+  display: none;
+}
+.planner-tools {
+  margin-left: auto;
+  gap: 2px;
+}
+.planner-group {
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 140px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  padding-right: 16px;
+  margin-right: 8px;
+  border-right: 1px solid var(--line);
+}
+.planner-tools :is(.icon-btn, .finish-switch) {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  background: none;
+  border: 0;
+  padding: 0;
+  border-radius: 6px;
+  color: var(--text);
+}
+.planner-tools :is(.icon-btn, .finish-switch):hover,
+.planner-login:hover,
+.planner-account button:hover,
+.planner-account [aria-current] {
+  background: var(--green-soft);
+  color: var(--green);
+}
+.planner-tools .finish-switch span {
+  display: none;
+}
+.planner-login {
+  white-space: nowrap;
+  gap: 7px;
+  margin-left: 12px;
+  padding: 0 15px;
+  cursor: pointer;
+  height: 38px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+.planner-account {
+  position: relative;
+}
+.planner-account summary::-webkit-details-marker {
+  display: none;
+}
+.planner-account > div {
+  position: absolute;
+  max-height: calc(100dvh - 86px);
+  overflow-y: auto;
+  z-index: 42;
+  right: 0;
+  top: calc(100% + 8px);
+  min-width: 230px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  padding: 6px;
+  border-radius: 7px;
+}
+.planner-account button {
+  width: 100%;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.workspace .page-heading {
+  margin: 28px 0 22px;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.heading-title,
+.workspace .heading-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: calc(3 * var(--space));
+  max-width: 100%;
+}
+
+.heading-title h1 {
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  letter-spacing: -0.038em;
+  font-weight: 640;
+  overflow-wrap: anywhere;
+}
+.heading-title h1:first-letter {
+  text-transform: uppercase;
+}
+.workspace .heading-actions {
+  justify-content: flex-start;
+}
+.workspace .heading-actions:empty {
+  display: none;
+}
+.planner-week {
+  margin-top: 3px;
+  padding-left: 14px;
+  border-left: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.workspace .page-heading .semester-select {
+  font-size: 0.9rem;
+  max-width: min(100%, 250px);
+  padding: 7px 32px 7px 12px;
+  min-height: var(--control-height);
+  line-height: 1.35;
+}
+.app-footer {
+  gap: 10px;
+  margin-top: 36px;
+  padding: 20px 0;
+}
+.app-footer .legal-links,
+.app-footer > span {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+.app-footer > span {
+  font-weight: 600;
+}
+.app-footer > span > .brand-symbol {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+}
+.workspace main {
+  container: planner / inline-size;
+}
+.planner-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.76fr) minmax(0, 1fr);
+  column-gap: clamp(30px, 3.6vw, 54px);
+  row-gap: 26px;
+}
+.planner-day {
+  min-width: 0;
+  container: agenda / inline-size;
+}
+[data-compact] .planner-bar {
+  min-height: 56px;
+}
+[data-compact] .page-heading {
+  margin: 16px 0;
+}
+[data-compact] .heading-title h1 {
+  font-size: 1.5rem;
+}
+[data-compact] .app-footer {
+  margin-top: 20px;
+  padding-block: 12px;
+}

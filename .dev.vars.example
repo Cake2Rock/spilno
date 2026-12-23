@@ -1,0 +1,5 @@
+# Local demo only. Copy to .dev.vars and choose your own local values.
+INITIAL_SETUP_KEY=spilno-local-setup-only
+BACKUP_SERVICE_TOKEN=spilno-local-service-only
+# Google Classroom and Drive are optional integrations; never commit real secrets.
+# CLASSROOM_ENCRYPTION_KEY=

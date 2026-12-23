@@ -1,0 +1,165 @@
+/* A browser-local winter surprise, independent of account and academic data. */
+:root[data-season="winter"] {
+  --bg: #f4f8f6;
+  --surface: #fffefa;
+  --sidebar: #f3f7f0;
+  --green: #215b49;
+  --green-soft: #e3eee3;
+  --accent: #e9d49c;
+  --line: #dae7df;
+  --red: #ae3d42;
+}
+:root[data-season="winter"][data-theme="dark"] {
+  --bg: #12251f;
+  --surface: #1d342b;
+  --sidebar: #162c23;
+  --text: #eef4e7;
+  --muted: #adbeaf;
+  --green: #b2d8bd;
+  --green-soft: #294d3c;
+  --accent: #dfc780;
+  --field: #172b23;
+  --line: #365545;
+  --red: #f2a2a2;
+}
+:root[data-season="winter"] .brand-period {
+  color: #c24b4b;
+}
+:root[data-season="winter"] .brand-symbol {
+  background-color: #fcf3d8;
+  box-shadow: 0 0 0 2px #d6b86a55;
+}
+:root[data-season="winter"] .topbar,
+:root[data-season="winter"] .legal-header {
+  border-bottom-color: #ba4f4f55;
+  position: relative;
+}
+:root[data-season="winter"] .page-heading h1,
+:root[data-season="winter"] .legal-intro h1 {
+  text-shadow: 0 2px 0 #d6b86a22;
+}
+.privacy-secret {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+  min-height: 44px;
+}
+.privacy-gnome {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 3px;
+  opacity: 0.58;
+  transform: rotate(-8deg);
+  border-radius: 12px;
+}
+.privacy-gnome:hover,
+.privacy-gnome:focus-visible {
+  opacity: 1;
+  transform: rotate(0);
+  background: var(--green-soft);
+}
+.privacy-secret .gnome-greeting {
+  font-size: 15px;
+  color: var(--green);
+  margin: 0;
+  line-height: 1.5;
+}
+.winter-snow {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 41;
+  overflow: hidden;
+}
+.winter-snow span {
+  position: absolute;
+  top: -30px;
+  font-size: 15px;
+  color: #a5bdba;
+  opacity: 0.55;
+  animation: winter-fall 16s linear infinite;
+  user-select: none;
+}
+:root[data-theme="dark"] .winter-snow span {
+  color: #e1f1e8;
+}
+.winter-toggle {
+  position: fixed;
+  bottom: 100px;
+  right: 18px;
+  z-index: 44;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 10px 14px;
+  min-height: 44px;
+  font-size: 14px;
+  box-shadow: 0 5px 22px #143b2520;
+}
+.winter-toggle:hover {
+  border-color: var(--green);
+}
+@keyframes winter-fall {
+  from {
+    transform: translate3d(0, -30px, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(38px, 110vh, 0) rotate(100deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow {
+    display: none;
+  }
+  .privacy-gnome {
+    transform: none;
+  }
+}
+@media (max-width: 640px) {
+  .winter-toggle {
+    right: 10px;
+    bottom: 110px;
+  }
+  .winter-toggle span {
+    display: none;
+  }
+}
+
+.winter-garland {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 3;
+  transform-origin: center top;
+}
+.winter-snow-drift {
+  position: absolute;
+  inset: 0;
+  transform: translate3d(0, var(--snow-scroll-y, 0px), 0);
+  will-change: transform;
+}
+:root[data-season="winter"] .workspace main {
+  padding-top: 44px;
+}
+:root[data-season="winter"] .legal-main {
+  padding-top: 76px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .winter-snow-drift {
+    transform: none;
+    will-change: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .winter-garland {
+    transform: none !important;
+  }
+}

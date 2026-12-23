@@ -1,0 +1,230 @@
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.loading-screen p {
+  color: var(--muted);
+  font-size: 15px;
+}
+.delete-lesson-message {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+.deadline-attachments .deadline-dropzone {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 110px;
+  border: 2px dashed var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--green);
+  cursor: pointer;
+  transition:
+    border-color 0.15s,
+    background 0.15s;
+}
+.deadline-dropzone > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  pointer-events: none;
+}
+.deadline-attachments .deadline-dropzone input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  padding: 0;
+}
+.deadline-dropzone:hover,
+.deadline-dropzone:focus-within,
+.deadline-dropzone.is-dragging {
+  border-color: var(--green);
+  background: var(--green-soft);
+}
+.deadline-dropzone:focus-within {
+  outline: 2px solid var(--green);
+  outline-offset: 3px;
+}
+.deadline-dropzone.is-disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.deadline-file-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.deadline-file-row span {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.deadline-file-row button {
+  flex-shrink: 0;
+}
+.classroom {
+  max-width: 990px;
+  overflow-wrap: anywhere;
+}
+.classroom-section {
+  padding-block: 20px;
+}
+.classroom-section:first-child {
+  padding-top: 0;
+}
+.classroom-section + .classroom-section {
+  border-top: 1px solid var(--line);
+}
+.classroom-section h2,
+.classroom-advanced summary {
+  font-size: 18px;
+  font-weight: 600;
+}
+.classroom-section p:not(.notice),
+.classroom-setup {
+  color: var(--muted);
+  font-size: 15px;
+  max-width: 76ch;
+  line-height: 1.55;
+  margin-top: 8px;
+}
+.classroom-section p strong {
+  color: var(--text);
+}
+.classroom .notice.error {
+  display: block;
+  font-size: 15px;
+  padding: 12px 14px;
+  line-height: 1.5;
+}
+.classroom-section .notice {
+  margin: 12px 0 0;
+}
+.classroom-section a,
+.classroom-section summary:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.classroom-actions,
+.classroom-heading,
+.classroom-sync {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.classroom-heading {
+  justify-content: space-between;
+}
+.classroom-actions:not(:empty),
+.classroom-sync {
+  margin-top: 16px;
+}
+.classroom-section .btn {
+  white-space: normal;
+}
+.classroom-mapping,
+.classroom-config {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+.classroom-config {
+  margin-top: 16px;
+  gap: 32px;
+}
+.classroom-config p:first-child {
+  margin-top: 0;
+}
+.classroom-mapping {
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.classroom-mapping strong {
+  font-weight: 500;
+}
+.classroom-mapping small {
+  display: block;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 3px;
+}
+.classroom-sync {
+  flex-wrap: nowrap;
+  width: fit-content;
+  cursor: pointer;
+  font-size: 15px;
+}
+.classroom-sync input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+.classroom-credentials,
+.classroom-credentials label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  align-content: start;
+  min-width: 0;
+}
+.classroom-credentials label {
+  font-size: 15px;
+  gap: 6px;
+}
+.classroom-credentials input,
+.classroom-mapping select {
+  min-width: 0;
+  font-size: 16px;
+}
+.classroom-credentials button {
+  justify-self: start;
+}
+.classroom-advanced summary {
+  cursor: pointer;
+}
+.classroom-guide summary {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--green);
+}
+.classroom-setup {
+  padding-left: 20px;
+}
+.classroom-setup li {
+  margin-top: 8px;
+}
+.classroom-uri {
+  display: block;
+  margin: 6px 0 14px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  user-select: all;
+  font-size: 14px;
+}
+@media (max-width: 760px) {
+  .classroom-mapping,
+  .classroom-config {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+  .classroom-config {
+    gap: 20px;
+  }
+}

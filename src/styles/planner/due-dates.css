@@ -1,0 +1,49 @@
+.planner-due .planner-title {
+  padding-bottom: 12px;
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+.due-entry {
+  grid-template-columns: 3rem minmax(0, 1fr) 16px;
+  padding: 21px 0;
+  gap: 17px;
+}
+.due-entry time {
+  align-self: start;
+  display: grid;
+  justify-items: center;
+  font-size: 0.89rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.due-entry time strong {
+  font-weight: 570;
+  letter-spacing: -0.035em;
+  font-size: 1.55rem;
+  color: var(--text);
+  line-height: 1.2;
+}
+.due-entry time.near,
+.due-entry time.near strong,
+time.near + .entry-label .due-time {
+  color: var(--red);
+}
+.due-entry .entry-label {
+  gap: 6px;
+}
+.due-entry .due-time {
+  font-size: 0.845rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 520;
+  color: var(--text);
+}
+@container planner (max-width:980px) {
+  .due-entry {
+    grid-template-columns: 2.35rem minmax(0, 1fr) 16px;
+    padding-block: 16px;
+    gap: 11px;
+  }
+  .due-entry time strong {
+    font-size: 1.35rem;
+  }
+}

@@ -1,0 +1,186 @@
+.planner-cover {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background: var(--birthday-focus, #123f36);
+  color: var(--birthday-focus-text, #fcfcf5);
+  padding: 23px 27px 24px;
+  border-radius: 9px;
+}
+.planner-cover img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 48%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: bottom right;
+  z-index: -1;
+  pointer-events: none;
+}
+.cover-copy {
+  width: 57%;
+  overflow-wrap: anywhere;
+}
+.cover-label,
+.cover-actions,
+.cover-actions button,
+.cover-info,
+.cover-info span {
+  display: flex;
+  align-items: center;
+}
+.cover-label {
+  font-size: 0.875rem;
+  gap: 10px;
+  color: var(--birthday-focus-muted, #c6dfd6);
+}
+.cover-label span {
+  font-weight: 600;
+  color: var(--birthday-focus-text, #f5dea6);
+  padding-right: 10px;
+  border-right: 1px solid #ffffff4d;
+  line-height: 1.1;
+}
+.planner-cover h2 {
+  font-size: clamp(1.35rem, 3.7cqi, 1.7rem);
+  letter-spacing: -0.035em;
+  line-height: 1.22;
+  margin: 12px 0 4px;
+  text-wrap: balance;
+  font-weight: 590;
+}
+.cover-copy p {
+  color: var(--birthday-focus-muted, #c6dfd6);
+  font-size: 0.925rem;
+}
+.cover-info {
+  flex-wrap: wrap;
+  margin: 13px 0 18px;
+  gap: 6px 18px;
+  font-size: 0.94rem;
+  font-weight: 520;
+  font-variant-numeric: tabular-nums;
+}
+.cover-info span {
+  gap: 7px;
+  min-width: 0;
+}
+.cover-info svg {
+  flex: none;
+  stroke-width: 1.7;
+}
+.cover-actions {
+  gap: 6px 14px;
+  flex-wrap: wrap;
+}
+.cover-copy p + .cover-actions {
+  margin-top: 20px;
+}
+.cover-actions button {
+  min-height: 36px;
+  gap: 9px;
+  font-size: 0.885rem;
+  font-weight: 560;
+}
+.cover-actions button:first-child {
+  padding-inline: 14px;
+  background: var(--birthday-focus-text, #f3f7ef);
+  border-radius: 5px;
+  color: var(--birthday-focus, #123f36);
+}
+.cover-actions button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cover-actions button:first-child:hover {
+  text-decoration: none;
+  background: #e0eddf;
+}
+.cover-actions button:focus-visible {
+  outline-color: currentColor;
+}
+.cover-actions button:first-child:focus-visible {
+  outline-color: white;
+}
+[data-compact] .planner-cover {
+  padding: 16px 20px;
+}
+[data-compact] .planner-cover h2 {
+  font-size: 1.25rem;
+  margin: 6px 0 2px;
+}
+[data-compact] .cover-info {
+  margin: 8px 0 10px;
+}
+@container agenda (max-width:610px) {
+  .planner-cover {
+    padding: 20px;
+  }
+  .cover-copy {
+    width: 67%;
+  }
+  .planner-cover img {
+    right: -12%;
+    width: 49%;
+  }
+}
+@container agenda (max-width:455px) {
+  .planner-cover {
+    padding: 17px 18px 18px;
+  }
+  .cover-copy {
+    width: 100%;
+  }
+  .planner-cover img {
+    display: none;
+  }
+  .cover-info {
+    margin: 10px 0 14px;
+    gap: 5px 12px;
+  }
+  .cover-info,
+  .cover-copy p {
+    font-size: 0.875rem;
+  }
+  .planner-cover h2 {
+    margin-top: 9px;
+  }
+  .cover-label {
+    font-size: 0.845rem;
+  }
+}
+.class-progress {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  background: #f5dea6;
+}
+@container agenda (min-width:255px) and (max-width:455px) {
+  .planner-cover[data-journal="false"]:has(.cover-info) img {
+    display: block;
+    width: clamp(108px, 40cqi, 130px);
+    right: -4px;
+  }
+  .planner-cover[data-journal="false"] .cover-info {
+    max-width: calc(100% - clamp(82px, 26cqi, 95px));
+  }
+}
+@container agenda (max-width:340px) {
+  .planner-cover[data-journal="true"] .cover-actions {
+    gap: 10px;
+  }
+  .planner-cover[data-journal="true"] .cover-actions button {
+    font-size: 0.875rem;
+    gap: 6px;
+  }
+  .planner-cover[data-journal="true"] .cover-actions button:first-child {
+    padding-inline: 10px;
+  }
+  .planner-cover[data-journal="true"] .cover-actions button svg {
+    display: none;
+  }
+}

@@ -1,0 +1,239 @@
+/* Public documents remain readable without JavaScript or an account. */
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 22px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.legal-links a:hover,
+.legal-back:hover {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.app-footer {
+  flex-wrap: wrap;
+  align-items: center;
+}
+.app-footer .legal-links {
+  color: var(--text);
+}
+.loading-screen .legal-links {
+  justify-content: center;
+  padding: 16px 20px 0;
+}
+.loading-screen .loading-description {
+  max-width: 390px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--text);
+  line-height: 1.6;
+}
+.classroom-disclosure {
+  font-size: 16px;
+  line-height: 1.7;
+}
+.classroom-disclosure a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.legal-page {
+  min-height: 100vh;
+}
+.legal-header,
+.legal-footer {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 26px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.legal-header {
+  border-bottom: 1px solid var(--line);
+}
+.legal-brand {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+.legal-brand span {
+  color: #739b49;
+}
+.legal-back {
+  font-size: 16px;
+}
+.legal-main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 38px 32px;
+}
+.legal-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--green);
+  margin: 0 0 20px;
+}
+.legal-intro h1 {
+  max-width: 760px;
+  font-size: clamp(26px, 3.5vw, 34px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+  margin: 0 0 24px;
+}
+.legal-lead {
+  max-width: 690px;
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 0 0 24px;
+}
+.legal-date {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0;
+}
+.legal-toc {
+  margin: 28px 0 34px;
+  padding: 20px 0;
+  border-block: 1px solid var(--line);
+}
+.legal-toc > p {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+.legal-toc ol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 30px;
+  margin: 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.legal-toc a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.legal-copy {
+  font-size: 17px;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+.legal-copy section {
+  scroll-margin-top: 24px;
+  margin: 0 0 42px;
+}
+.legal-copy h2,
+.legal-contact h2 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.4px;
+  margin: 0 0 18px;
+}
+.legal-copy p {
+  margin: 0 0 18px;
+}
+.legal-copy ul {
+  padding-left: 24px;
+  margin: 0 0 20px;
+}
+.legal-copy li {
+  margin-bottom: 12px;
+}
+.legal-copy a,
+.legal-contact a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: var(--green);
+}
+.legal-copy code {
+  font-size: 0.88em;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: var(--green-soft);
+}
+.legal-contact {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.legal-contact p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.legal-contact h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+.legal-footer {
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+  flex-wrap: wrap;
+  padding-bottom: 38px;
+}
+.legal-skip {
+  position: absolute;
+  left: 20px;
+  top: -100px;
+  z-index: 100;
+  background: var(--surface);
+  color: var(--text);
+  padding: 12px 18px;
+  border-radius: 6px;
+}
+.legal-skip:focus {
+  top: 12px;
+}
+@media (max-width: 640px) {
+  .legal-header,
+  .legal-footer {
+    padding: 20px;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+  .legal-brand {
+    font-size: 28px;
+  }
+  .legal-back {
+    font-size: 15px;
+  }
+  .legal-main {
+    padding: 24px 16px;
+  }
+  .legal-intro h1 {
+    letter-spacing: -1px;
+  }
+  .legal-lead {
+    font-size: 16px;
+  }
+  .legal-toc {
+    padding: 16px 0;
+    margin: 30px 0 38px;
+  }
+  .legal-toc ol {
+    grid-template-columns: 1fr;
+  }
+  .legal-copy h2 {
+    font-size: 20px;
+  }
+  .legal-copy {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+  .legal-contact {
+    padding: 22px;
+  }
+  .legal-footer .legal-links,
+  .app-footer .legal-links {
+    display: grid;
+    gap: 10px;
+  }
+}
